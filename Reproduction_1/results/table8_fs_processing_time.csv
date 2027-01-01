@@ -1,0 +1,6 @@
+FS_Method,Reproduced_Time_Seconds,Paper_Table8_Time_Seconds,N_Selected
+CHI,0.0154,66.1,19
+FI,0.3107,66.7,19
+RFE,0.0827,60.6,14
+CHI_FI_RFE_FT,0.4985,55.7,15
+FeatureX,0.344,53.2,7

@@ -1,0 +1,59 @@
+{
+  "literal_freq_ge_0.1_no_cap": {
+    "count": 16,
+    "features": [
+      "G2",
+      "G1",
+      "failures",
+      "absences",
+      "Walc",
+      "goout",
+      "school",
+      "freetime",
+      "Fedu",
+      "Dalc",
+      "studytime",
+      "Mjob",
+      "health",
+      "traveltime",
+      "famsize",
+      "higher"
+    ]
+  },
+  "consensus_count_ge_2_cap_10": {
+    "count": 7,
+    "features": [
+      "G2",
+      "G1",
+      "failures",
+      "absences",
+      "Walc",
+      "goout",
+      "school"
+    ]
+  },
+  "strict_intersection_count_eq_3": {
+    "count": 4,
+    "features": [
+      "G2",
+      "G1",
+      "failures",
+      "absences"
+    ]
+  },
+  "table9_exact": {
+    "count": 10,
+    "features": [
+      "G2",
+      "G1",
+      "Medu",
+      "higher",
+      "Fedu",
+      "studytime",
+      "romantic",
+      "reason",
+      "failures",
+      "absences"
+    ]
+  }
+}
